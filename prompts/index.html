@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>指令魔法書｜Emily's Digital Studio</title>
+<link rel="stylesheet" href="../assets/theme.css"><link rel="stylesheet" href="../assets/studio.css"><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav class="studio-nav" aria-label="工作室導覽"><a class="studio-back" data-studio-back href="../index.html">← 回上一頁</a><a class="studio-back" data-studio-home href="../index.html">返回首頁</a></nav>
+<script src="../assets/navigation.js"></script>
+<main>
+  <header class="library-hero"><div><h1>指令魔法書</h1><p class="english">Prompt Spellbook</p><p>收藏好用的 AI 指令，搜尋、選擇、一鍵複製。</p></div><div class="library-sparkle" aria-hidden="true">✦ <span>✧</span></div></header>
+  <section aria-label="指令搜尋及篩選">
+    <div class="searchbar"><span aria-hidden="true">⌕</span><input type="search" id="query" placeholder="搜尋名稱、內容、分類或標籤…" aria-label="搜尋指令"></div>
+    <div id="categories" class="filters" aria-label="依分類篩選"></div>
+    <div class="toolbar"><label for="tags">標籤 <select id="tags"><option value="">全部標籤</option></select></label><button type="button" class="reset" id="reset">清除篩選</button><span id="count" role="status">讀取中…</span></div>
+  </section>
+  <p id="data-note" class="note" hidden></p>
+  <p id="error" class="note" role="alert" hidden></p>
+  <div id="local" class="note" hidden><label for="file">本機預覽：選擇同資料夾內的 prompts.json</label><input type="file" id="file" accept=".json,application/json"></div>
+  <section id="cards" class="prompt-grid" aria-label="指令列表"></section>
+  <p id="empty" class="note" hidden>沒有符合條件的指令。請調整搜尋條件或分類。</p>
+</main>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<footer class="studio-footer">Emily's Digital Studio · Emily 的靈感百寶箱</footer>
+<script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "line-message",
+    "title": "LINE 訊息潤飾",
+    "category": "文字寫作",
+    "description": "將訊息改成自然、有禮貌的臺灣用語。",
+    "tags": [
+      "LINE",
+      "溝通",
+      "潤飾"
+    ],
+    "prompt": "請幫我潤飾以下 LINE 訊息，使用自然的臺灣繁體中文，保留原意，避免過度客套，並提供可直接傳送的版本。\n\n原文：［貼上訊息］",
+    "sample": true
+  },
+  {
+    "id": "english-polish",
+    "title": "英文文字潤飾",
+    "category": "英文學習",
+    "description": "以最小必要修改改善英文的清楚度與自然度。",
+    "tags": [
+      "英文",
+      "寫作"
+    ],
+    "prompt": "Please polish the following text with minimal editing. Preserve the original meaning and structure where possible. Improve grammar, clarity, and naturalness.\n\nText: ［貼上英文］",
+    "sample": true
+  },
+  {
+    "id": "dinner",
+    "title": "家常料理助手",
+    "category": "日常生活",
+    "description": "先確認手邊食材及份量，再討論晚餐。",
+    "tags": [
+      "料理",
+      "晚餐"
+    ],
+    "prompt": "請根據我提供的食材規劃家常晚餐。先詢問份量、口味及是否還有其他想法；等我確認完菜色後，再統整食材、調味比例及步驟。\n\n現有食材：［輸入食材］",
+    "sample": true
+  },
+  {
+    "id": "discussion",
+    "title": "跟我討論",
+    "category": "AI 工具",
+    "description": "以逐輪提問方式釐清構想。",
+    "tags": [
+      "需求分析",
+      "規劃"
+    ],
+    "prompt": "請用逐輪提問的方式協助我釐清構想。先簡短重述我的目標，每輪只處理最重要的一個議題，提出 1～3 個具體問題，適時給予選項與建議。等關鍵決策確認後再統整。\n\n我的構想：［輸入構想］",
+    "sample": true
+  },
+  {
+    "id": "reading",
+    "title": "英文文章篇章分析",
+    "category": "教學備課",
+    "description": "整理文章架構、段落功能與教學重點。",
+    "tags": [
+      "高中英文",
+      "閱讀"
+    ],
+    "prompt": "請以臺灣高中英文教師的角度，分析以下文章的全文組織、各段功能、銜接線索及教學重點。請保留文章原意，不虛構資訊。\n\n文章：［貼上文章］",
+    "sample": true
+  },
+  {
+    "id": "travel",
+    "title": "旅行規劃助手",
+    "category": "日常生活",
+    "description": "依目的地、預算與偏好討論行程。",
+    "tags": [
+      "旅遊",
+      "行程"
+    ],
+    "prompt": "請依照我提供的旅遊目的地、天數、預算及偏好，先確認必要資訊，再安排每日行程、交通方式與注意事項。\n\n旅遊需求：［輸入需求］",
+    "sample": true
+  }
+]
