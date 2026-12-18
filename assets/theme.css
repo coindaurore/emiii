@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400..800&display=swap");
+:root {
+  --studio-bg:#f6f7f8; --studio-paper:#fff; --studio-purple:#80618e; --studio-deep:#70517e;
+  --studio-ink:#493b50; --studio-muted:#74657c; --studio-line:#e1e3e6;
+  --studio-lavender:#b9b1d9; --studio-pink:#e8a5ad; --studio-yellow:#f3ce91;
+  --studio-blue:#9cafcf; --studio-sky:#a5c4e3; --studio-lilac-soft:#eee8f7; --studio-pink-soft:#f9e4e8;
+  --studio-blue-soft:#e3edf8; --studio-yellow-soft:#fff0d2;
+  --studio-font:"Microsoft JhengHei","微軟正黑體","Noto Sans TC",system-ui,sans-serif;
+}
+.studio-nav {font-family:var(--studio-font); box-sizing:border-box; display:flex; justify-content:space-between; align-items:center; gap:12px; max-width:1120px; margin:0 auto; padding:18px 24px; flex-wrap:wrap; font-size:14px; line-height:1.5; color:var(--studio-deep)}
+.studio-nav a {color:inherit; text-decoration:none; font-weight:650}
+.studio-brand {display:inline-flex; align-items:center; gap:9px; font-weight:750!important}
+.studio-mark {display:grid; place-items:center; width:32px; height:32px; border-radius:10px; font-size:21px; background:var(--studio-lilac-soft); color:var(--studio-purple)}
+.studio-nav-links {display:flex; gap:6px; align-items:center; flex-wrap:wrap}
+.studio-nav-links a {padding:8px 12px; border-radius:9px}
+.studio-nav-links a:hover,.studio-nav-links a[aria-current=page]{background:var(--studio-lilac-soft)}
+.studio-nav a:focus-visible {outline:3px solid var(--studio-purple);outline-offset:2px}
+.studio-footer {text-align:center;color:var(--studio-muted);font-size:13px;padding:24px 16px;border-top:1px solid var(--studio-line)}
+@media(max-width:600px){.studio-nav{padding:14px 16px;gap:8px}.studio-nav-links{gap:2px}.studio-nav-links a{padding:7px 9px}}
+@media print {.studio-nav,.studio-no-print{display:none!important}}
+
+.studio-nav{width:min(1120px,calc(100% - 32px));justify-content:flex-start;padding:14px 0}
+.studio-back{display:inline-flex;align-items:center;padding:8px 12px;border:1px solid var(--studio-line);border-radius:9px;background:var(--studio-paper)}
+.studio-back:hover{background:var(--studio-lilac-soft)}
