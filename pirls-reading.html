@@ -4,39 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>高中英文閱讀題組｜Emily 的英文百寶袋</title>
+<link rel="stylesheet" href="./assets/theme.css">
 <style>
   * { box-sizing: border-box; }
-  body { margin: 0; background: #faf6ee; color: #503d54; font: 1rem/1.65 system-ui, sans-serif; }
+  body { margin: 0; background: #f6f7f8; color: #493b50; font: 1rem/1.65 var(--studio-font); }
   main { width: min(70rem, calc(100% - 2rem)); margin: 2rem auto; }
-  header { margin-bottom: 1.25rem; padding: clamp(1.25rem, 5vw, 3rem); background: #f1e5f2; border-radius: 1.4rem; }
+  header { margin-bottom: 1.25rem; padding: clamp(1.25rem, 5vw, 3rem); background: #eee8f7; border-radius: 1.4rem; }
   h1 { margin: .4rem 0; line-height: 1.18; font-size: clamp(1.75rem, 5vw, 3.2rem); }
   h2 { margin: 0 0 .75rem; }
   header p { margin-bottom: 0; }
-  a { color: #783879; text-underline-offset: .2em; }
+  a { color: #70517e; text-underline-offset: .2em; }
   .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
-  .card { padding: clamp(1rem, 3vw, 1.6rem); background: #fffdf8; border: 1px solid #e8ddd2; border-radius: 1rem; }
+  .card { padding: clamp(1rem, 3vw, 1.6rem); background: #ffffff; border: 1px solid #e6dce9; border-radius: 1rem; }
   .row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
   .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.25rem, 1fr)); gap: .6rem; margin-bottom: 1rem; }
   label { display: block; font-weight: 650; }
   input, select, textarea, button { font: inherit; color: inherit; }
-  select, textarea, input[type=password] { width: 100%; border: 1px solid #ac98ab; border-radius: .55rem; background: white; padding: .5rem .65rem; }
+  select, textarea, input[type=password] { width: 100%; border: 1px solid #b9b1d9; border-radius: .55rem; background: white; padding: .5rem .65rem; }
   textarea { resize: vertical; }
-  button { cursor: pointer; border: 1px solid #b99abb; border-radius: .65rem; padding: .45rem .75rem; background: #f4eaf4; }
-  button.primary { color: white; background: #713774; border-color: #713774; }
+  button { cursor: pointer; border: 1px solid #b9b1d9; border-radius: .65rem; padding: .45rem .75rem; background: #eee8f7; }
+  button.primary { color: white; background: #70517e; border-color: #70517e; }
   button:disabled { opacity: .6; cursor: wait; }
-  :focus-visible { outline: 2px solid #713774; outline-offset: 3px; }
-  summary { cursor: pointer; color: #713774; }
+  :focus-visible { outline: 2px solid #70517e; outline-offset: 3px; }
+  summary { cursor: pointer; color: #70517e; }
   details { margin: .9rem 0; }
   small { display: block; margin: .3rem 0 .65rem; }
-  #status { color: #713774; margin: .6rem 0 0; min-height: 1.65em; }
+  #status { color: #70517e; margin: .6rem 0 0; min-height: 1.65em; }
   #worksheet { overflow-wrap: anywhere; }
   #worksheet h2 { margin-top: 1rem; }
   .passage { white-space: pre-wrap; }
   .passage p { margin: .65em 0; }
-  .paragraph-number { color: #713774; font-size: .82em; font-weight: 650; margin-right: .55em; }
+  .paragraph-number { color: #70517e; font-size: .82em; font-weight: 650; margin-right: .55em; }
   .question { margin: .85rem 0; }
   .choices { list-style-type: upper-alpha; }
-  .teacher { margin-top: 1.4rem; border-top: 1px solid #e8ddd2; }
+  .teacher { margin-top: 1.4rem; border-top: 1px solid #e6dce9; }
   .teacher p { margin: .35rem 0; }
   [hidden] { display: none !important; }
   @media (max-width: 53rem) { .layout { grid-template-columns: 1fr; } }
@@ -55,9 +56,11 @@
 <script src="./pirls-reading.js" defer></script>
 </head>
 <body>
+<nav class="studio-nav" aria-label="工作室導覽"><a class="studio-back" data-studio-back href="./teaching.html">← 回上一頁</a><a class="studio-back" data-studio-home href="./index.html">返回首頁</a></nav>
+<script src="./assets/navigation.js"></script>
 <main>
   <header class="screen">
-    <a href="./index.html">← 回英文百寶袋</a>
+    <a href="./teaching.html">← 回英文百寶袋</a>
     <h1>高中英文閱讀題組產生器</h1>
     <p>依 PIRLS 四項理解歷程出題，製作英文學習單與教師解答。</p>
   </header>
